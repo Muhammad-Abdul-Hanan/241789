@@ -1,0 +1,5 @@
+{
+  "valid": false,
+  "firstRejectedStatement": "primal.case[A]",
+  "reason": "Expected score 9 < claimed value 99"
+}

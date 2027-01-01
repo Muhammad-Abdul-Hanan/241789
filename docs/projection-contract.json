@@ -1,0 +1,29 @@
+{
+  "roles": {
+    "keeper": {
+      "Asleep": ["phase", "version", "title"],
+      "Dreaming": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"],
+      "Awake": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"],
+      "Published": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"]
+    },
+    "iris": {
+      "Asleep": ["phase", "title"],
+      "Dreaming": ["phase", "channel", "mode", "title", "beat", "submitted", "signal", "ownTable", "prescribed"],
+      "Awake": ["phase", "channel", "mode", "title", "beat", "submitted", "signal", "ownTable", "prescribed"],
+      "Published": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"]
+    },
+    "echo": {
+      "Asleep": ["phase", "title"],
+      "Dreaming": ["phase", "channel", "mode", "title", "beat", "submitted", "signal", "ownTable", "prescribed"],
+      "Awake": ["phase", "channel", "mode", "title", "beat", "submitted", "signal", "ownTable", "prescribed"],
+      "Published": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"]
+    },
+    "audience": {
+      "Asleep": ["phase", "title"],
+      "Dreaming": ["phase", "title"],
+      "Awake": ["phase", "title"],
+      "Published": ["phase", "version", "world", "channel", "mode", "draw", "trace", "pending", "title", "result"]
+    }
+  },
+  "forbiddenBeforePublishedForGuides": ["version", "world", "trace", "pending", "result", "draw"]
+}

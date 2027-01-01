@@ -1,0 +1,149 @@
+openapi: 3.0.3
+info:
+  title: Lucid Memory Theatre API
+  version: 1.0.0
+  description: CS-301L Lucid distributed memory theatre API
+paths:
+  /health:
+    get:
+      summary: Health and DB readiness check
+      responses:
+        "200":
+          description: Service healthy
+  /metrics:
+    get:
+      summary: Prometheus metrics
+      responses:
+        "200":
+          description: Prometheus text format
+  /login:
+    post:
+      summary: Authenticate seat (keeper, iris, echo)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, password]
+              properties:
+                name: { type: string, enum: [keeper, iris, echo] }
+                password: { type: string }
+      responses:
+        "201": { description: JWT access token }
+        "401": { description: Invalid credentials }
+  /refresh:
+    post:
+      summary: Renew short-lived access token
+      responses:
+        "201": { description: New JWT token }
+  /logout:
+    post:
+      summary: Revoke current JWT jti across replicas
+      responses:
+        "201": { description: Revoked }
+  /api/atlas:
+    get:
+      summary: Get active or uploaded atlas by revision
+      responses:
+        "200": { description: Atlas JSON }
+  /api/atlas/upload:
+    post:
+      summary: Validate and register a new atlas revision
+      responses:
+        "201": { description: Revision ID and canonical JSON }
+        "400": { description: Validation error }
+  /api/atlas/corrections:
+    get:
+      summary: List bitemporal scoring corrections
+      responses:
+        "200": { description: List of corrections }
+    post:
+      summary: Append a bitemporal scoring correction (keeper only)
+      responses:
+        "201": { description: Accepted correction }
+        "403": { description: Keeper only }
+  /api/dive/{id}:
+    get:
+      summary: Read role-projected dive state (live or ?at=version)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string, pattern: "^[a-z0-9-]{1,40}$" }
+        - name: at
+          in: query
+          schema: { type: integer }
+      responses:
+        "200": { description: Role-filtered projection }
+    post:
+      summary: Submit open, choose (with beat), or publish command
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string, pattern: "^[a-z0-9-]{1,40}$" }
+      responses:
+        "201": { description: Command accepted or idempotent replay receipt }
+        "403": { description: Insufficient seat authority }
+        "409": { description: Conflict or key reused with different meaning }
+  /api/dive/{id}/events:
+    get:
+      summary: Full decision journal (keeper or Published only)
+      responses:
+        "200": { description: Ordered decisions }
+  /api/dive/{id}/plan:
+    get:
+      summary: Search safe pure policies for channel
+      responses:
+        "200": { description: Policy catalogue }
+  /api/dive/{id}/lottery:
+    get:
+      summary: Exact BigInt rational shared lottery and dual certificate
+      responses:
+        "200": { description: Lottery certificate }
+  /api/dive/{id}/underwater:
+    get:
+      summary: Underwater experiment certificate
+      responses:
+        "200": { description: Underwater certificate }
+  /api/dive/{id}/notes:
+    get:
+      summary: Read OR-set margin notes
+      responses:
+        "200": { description: Raw rows and visible OR-set }
+    post:
+      summary: Add or remove margin note (Published only, valid frame 1..H)
+      responses:
+        "201": { description: Updated notes }
+  /api/dive/{id}/interpretation:
+    get:
+      summary: Re-evaluate dive at archive sequence (?seq=N&beat=B)
+      responses:
+        "200": { description: Re-scored trace or single beat }
+  /api/dive/{id}/feed:
+    get:
+      summary: Role-filtered SSE stream
+      responses:
+        "200": { description: text/event-stream }
+  /api/jobs:
+    post:
+      summary: Create bounded optimisation job
+      responses:
+        "201": { description: Job with fencingToken }
+  /api/jobs/{jobId}/pause:
+    post:
+      summary: Pause job
+      responses:
+        "201": { description: Paused }
+  /api/jobs/{jobId}/resume:
+    post:
+      summary: Resume job and increment fencingToken
+      responses:
+        "201": { description: Resumed with new fencingToken }
+  /api/jobs/{jobId}/checkpoint:
+    post:
+      summary: Save checkpoint if fencingToken matches current
+      responses:
+        "201": { description: Saved }
+        "409": { description: Stale fencing token }

@@ -1,0 +1,40 @@
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dive/:id, GET} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/atlas/corrections, GET} route[39m[38;5;3m +1ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/atlas/corrections, POST} route[39m[38;5;3m +4ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dive/:id/interpretation, GET} route[39m[38;5;3m +1ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dive/:id/reinterpret-plan, POST} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/jobs, POST} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/jobs/:jobId/pause, POST} route[39m[38;5;3m +1ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/jobs/:jobId/resume, POST} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/jobs/:jobId/cancel, POST} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/jobs/:jobId/checkpoint, POST} route[39m[38;5;3m +0ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dive/:id/events, GET} route[39m[38;5;3m +1ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/dive/:id, POST} route[39m[38;5;3m +10ms[39m
+# [32m[Nest] 1052  - [39m01/01/2027, 10:25:40 AM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +19ms[39m
+# Subtest: C5/C6/C7/C9/C10/C11/C14: HTTP race (Exhibit C1), bitemporal corrections, fencing tokens, and token revocation
+ok 27 - C5/C6/C7/C9/C10/C11/C14: HTTP race (Exhibit C1), bitemporal corrections, fencing tokens, and token revocation
+  ---
+  duration_ms: 1151.768403
+  type: 'test'
+  ...
+# Subtest: D2: diffAtlases detects removed policies, floor and lottery changes
+ok 28 - D2: diffAtlases detects removed policies, floor and lottery changes
+  ---
+  duration_ms: 221.536239
+  type: 'test'
+  ...
+# Subtest: D3: minimal counterexample finds 2-world weights [1,1] where lottery > pure floor
+ok 29 - D3: minimal counterexample finds 2-world weights [1,1] where lottery > pure floor
+  ---
+  duration_ms: 0.879819
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 58472.633578

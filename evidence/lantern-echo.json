@@ -1,0 +1,69 @@
+{
+  "atlasTitle": "Lantern Canal",
+  "atlasRevision": "c9a541c64a400267e9dfc2290ad5c1dd385c6e319ec94e8d6f13fa20d39288ed",
+  "channel": "echo",
+  "caseOrder": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "feasible": true,
+  "value": "9",
+  "valueNumber": 9,
+  "totalTickets": "1",
+  "support": [
+    {
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/000/00/_": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/_": 0,
+        "iris/0//_": 0,
+        "iris/00/0/_": 0,
+        "iris/000/00/0": 0,
+        "iris/000/00/1": 0,
+        "iris/01/0/_": 0,
+        "iris/011/00/0": 0,
+        "iris/011/00/1": 1
+      },
+      "canonical": "echo/0//_=0\necho/00/0/_=0\necho/000/00/_=0\necho/01/0/_=1\necho/011/01/_=0\niris/0//_=0\niris/00/0/_=0\niris/000/00/0=0\niris/000/00/1=0\niris/01/0/_=0\niris/011/00/0=0\niris/011/00/1=1",
+      "pay": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "probability": "1",
+      "tickets": "1"
+    }
+  ],
+  "dual": [
+    {
+      "caseId": "A",
+      "weight": "1",
+      "expectedScore": "9",
+      "tight": true
+    },
+    {
+      "caseId": "B",
+      "weight": "0",
+      "expectedScore": "9",
+      "tight": true
+    },
+    {
+      "caseId": "C",
+      "weight": "0",
+      "expectedScore": "9",
+      "tight": true
+    },
+    {
+      "caseId": "D",
+      "weight": "0",
+      "expectedScore": "9",
+      "tight": true
+    }
+  ],
+  "allSafeCount": 60
+}

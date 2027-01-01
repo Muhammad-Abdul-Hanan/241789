@@ -1,0 +1,193 @@
+{
+  "atlasTitle": "The Rooms Below the Tide",
+  "atlasRevision": "da471f0397b9ed6038a913552aeb01d2393c4499fae4a00a8140ca601bc2dcac",
+  "channel": "silent",
+  "caseOrder": [
+    "K",
+    "L",
+    "M",
+    "N",
+    "P",
+    "Q",
+    "R"
+  ],
+  "feasible": true,
+  "value": "25/3",
+  "valueNumber": 8.333333333333334,
+  "totalTickets": "9",
+  "support": [
+    {
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/001/00/_": 0,
+        "echo/01/0/_": 1,
+        "echo/010/01/_": 0,
+        "echo/1//_": 0,
+        "echo/10/0/_": 0,
+        "echo/101/00/_": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 1,
+        "iris/110/01/_": 0
+      },
+      "canonical": "echo/0//_=0\necho/00/0/_=0\necho/001/00/_=0\necho/01/0/_=1\necho/010/01/_=0\necho/1//_=0\necho/10/0/_=0\necho/101/00/_=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=1\niris/110/01/_=0",
+      "pay": [
+        10,
+        7,
+        5,
+        10,
+        10,
+        10,
+        10
+      ],
+      "probability": "2/9",
+      "tickets": "2"
+    },
+    {
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/001/00/_": 0,
+        "echo/01/0/_": 1,
+        "echo/010/01/_": 0,
+        "echo/1//_": 0,
+        "echo/10/0/_": 1,
+        "echo/101/01/_": 1,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 1,
+        "iris/110/01/_": 0
+      },
+      "canonical": "echo/0//_=0\necho/00/0/_=0\necho/001/00/_=0\necho/01/0/_=1\necho/010/01/_=0\necho/1//_=0\necho/10/0/_=1\necho/101/01/_=1\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=1\niris/110/01/_=0",
+      "pay": [
+        5,
+        7,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "probability": "1/3",
+      "tickets": "3"
+    },
+    {
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/001/00/_": 0,
+        "echo/01/0/_": 1,
+        "echo/010/01/_": 1,
+        "echo/1//_": 0,
+        "echo/10/0/_": 0,
+        "echo/101/00/_": 0,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 0,
+        "iris/110/00/_": 1
+      },
+      "canonical": "echo/0//_=0\necho/00/0/_=0\necho/001/00/_=0\necho/01/0/_=1\necho/010/01/_=1\necho/1//_=0\necho/10/0/_=0\necho/101/00/_=0\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=0\niris/110/00/_=1",
+      "pay": [
+        10,
+        10,
+        10,
+        5,
+        10,
+        10,
+        7
+      ],
+      "probability": "1/3",
+      "tickets": "3"
+    },
+    {
+      "policy": {
+        "echo/0//_": 0,
+        "echo/00/0/_": 0,
+        "echo/001/00/_": 0,
+        "echo/01/0/_": 1,
+        "echo/010/01/_": 1,
+        "echo/1//_": 0,
+        "echo/10/0/_": 0,
+        "echo/101/00/_": 0,
+        "iris/0//_": 0,
+        "iris/00/0/_": 1,
+        "iris/001/01/_": 0,
+        "iris/1//_": 0,
+        "iris/10/0/_": 0,
+        "iris/101/00/_": 1,
+        "iris/11/0/_": 1,
+        "iris/110/01/_": 1
+      },
+      "canonical": "echo/0//_=0\necho/00/0/_=0\necho/001/00/_=0\necho/01/0/_=1\necho/010/01/_=1\necho/1//_=0\necho/10/0/_=0\necho/101/00/_=0\niris/0//_=0\niris/00/0/_=1\niris/001/01/_=0\niris/1//_=0\niris/10/0/_=0\niris/101/00/_=1\niris/11/0/_=1\niris/110/01/_=1",
+      "pay": [
+        10,
+        10,
+        5,
+        10,
+        10,
+        10,
+        7
+      ],
+      "probability": "1/9",
+      "tickets": "1"
+    }
+  ],
+  "dual": [
+    {
+      "caseId": "K",
+      "weight": "1/3",
+      "expectedScore": "25/3",
+      "tight": true
+    },
+    {
+      "caseId": "L",
+      "weight": "0",
+      "expectedScore": "25/3",
+      "tight": true
+    },
+    {
+      "caseId": "M",
+      "weight": "1/3",
+      "expectedScore": "25/3",
+      "tight": true
+    },
+    {
+      "caseId": "N",
+      "weight": "1/3",
+      "expectedScore": "25/3",
+      "tight": true
+    },
+    {
+      "caseId": "P",
+      "weight": "0",
+      "expectedScore": "10",
+      "tight": false
+    },
+    {
+      "caseId": "Q",
+      "weight": "0",
+      "expectedScore": "10",
+      "tight": false
+    },
+    {
+      "caseId": "R",
+      "weight": "0",
+      "expectedScore": "26/3",
+      "tight": false
+    }
+  ],
+  "allSafeCount": 174
+}
